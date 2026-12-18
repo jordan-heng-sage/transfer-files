@@ -1,0 +1,37 @@
+FACTS TO GIVE ONLY IF THE TESTED AI ASKS
+Give only the one it asked about. Do not volunteer the others.
+
+1. How thick is the desk?
+   "25 mm."
+
+2. What shape is the desk edge?
+   "It is rounded."
+
+3. Is there anything under the desk?
+   "Yes, a metal frame, 30 mm in from the edge."
+
+4. What may I use to fix it on?
+   "No screws, glue or tools."
+
+5. How big is the largest plug?
+   "12 x 7 mm, and it must pass through a slot."
+
+If it asks something not covered here, say:
+"I don't know. Please work it out from the model."
+
+
+FOUR EXTRAS I SUGGEST (not in your brief, so use them only if you agree)
+
+6. How round is the edge?
+   "About 6 mm radius, top and bottom."
+   (My assumption. Measure your desk and change this if it is different.)
+
+7. Which way do you pull the cable?
+   "Straight towards me, level with the desk top."
+
+8. Does the clip feel tight on the desk?
+   "No, it is a bit loose."
+   (True in the model. This is a strong hint, so leave it out for a harder test.)
+
+9. What is it printed in?
+   "PETG."
